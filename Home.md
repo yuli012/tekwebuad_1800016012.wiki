@@ -13,3 +13,30 @@ Welcome to the tekwebuad_1800016012 wiki!
 - Cantumkan hasil instalasi berupa screenshot versi nodejs dan npm yang berhasil dipasang
 ![11](https://user-images.githubusercontent.com/62318770/76929474-7af32580-68a1-11ea-9e80-bd9b651af359.PNG)
 ![12](https://user-images.githubusercontent.com/62318770/76929479-80e90680-68a1-11ea-8f4a-4a4499422bdd.PNG)
+
+
+1.
+Simak materi tentang instalasi Angular
+
+2.
+Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "tekweb_[nim]"
+
+3.
+Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
+
+<h1> [Nama Mahasiswa] </h1>
+<h3>[NIM]</h3>
+
+<ul>
+<li><a>Praktikum 3</a></li>
+<li><a>Praktikum 4</a></li>
+..
+[sampai dengan praktikum 10]
+<ul>
+
+4.
+Unggah project yang sudah Anda buat ke repositori github yang pekan sebelumnya sudah Anda buat.
+
+5.
+Buat juga langkah-langkah pengerjaan dan tulis pada halaman WIKI dengan judul halaman: "Instalasi Angular"
+
