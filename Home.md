@@ -20,7 +20,7 @@ Simak materi tentang instalasi Angular
 
 2.
 Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "tekweb_[nim]"
-
+![NO 2](https://user-images.githubusercontent.com/62318770/77319285-c8b9c480-6ccb-11ea-9f64-53cb1273a924.PNG)
 3.
 Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
 
