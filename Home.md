@@ -23,6 +23,7 @@ Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "
 ![NO 2](https://user-images.githubusercontent.com/62318770/77319285-c8b9c480-6ccb-11ea-9f64-53cb1273a924.PNG)
 3.
 Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
+![NO 3](https://user-images.githubusercontent.com/62318770/77319321-e2f3a280-6ccb-11ea-9371-027f8d356763.PNG)
 
 <h1> [Nama Mahasiswa] </h1>
 <h3>[NIM]</h3>
@@ -39,4 +40,19 @@ Unggah project yang sudah Anda buat ke repositori github yang pekan sebelumnya s
 
 5.
 Buat juga langkah-langkah pengerjaan dan tulis pada halaman WIKI dengan judul halaman: "Instalasi Angular"
+Intalasi Angular
+•	Pastikan sudah menginstal node js
+•	Pasang Angular-CLi di global dengan cara npm install -g @angular/cli
+•	kemudian cek versi angular yang sudah di install dengan cara ng –version
+•	Buat project baru dengan cara ng new tekwebNIM
+•	Pilih YES untuk menambahkan angular routing
+•	Pilih SCSS
+•	gunakan: cd tekwebNIM
+•	Kemudian akan menampilkan localhost:2400
+•	Cek localhost pada web browser
+•	Setelah itu, cek folder project yang sudah dibuat tadi di localdisk C (folder: tekwebNIM)
+•	cek file index.html pada notepadd++/sublime
+•	kemudian buat file halamanutama.html
+•	save file halamanutama.html pada folder tekwebNIM
+•	Kirim project yang sudah dibuat melalui github
 
