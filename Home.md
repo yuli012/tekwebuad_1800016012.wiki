@@ -15,6 +15,8 @@ Welcome to the tekwebuad_1800016012 wiki!
 ![12](https://user-images.githubusercontent.com/62318770/76929479-80e90680-68a1-11ea-8f4a-4a4499422bdd.PNG)
 
 
+
+
 1.
 Simak materi tentang instalasi Angular
 
